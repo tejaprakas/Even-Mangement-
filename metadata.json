@@ -1,0 +1,5 @@
+{
+  "name": "Smart Campus Event Management Platform",
+  "description": "A secure, real-time event management system with role-based access, QR-based entry verification, and live analytics.",
+  "requestFramePermissions": ["camera"]
+}
